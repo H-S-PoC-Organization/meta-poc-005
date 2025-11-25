@@ -1,3 +1,7 @@
-﻿name: meta-poc-005
-version: 0.1
-deps: []
+﻿required_when:
+forbidden_when:
+requires:
+  - D >= 2.0
+conflicts:
+provides:
+replaces:
